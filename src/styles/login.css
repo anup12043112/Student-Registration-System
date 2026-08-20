@@ -1,0 +1,206 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-size: 10px;
+}
+
+.fb-lg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginBox {
+    width: 20rem;
+    height: 22rem;
+    background-color: #ffffff;
+    border-radius: .5rem;
+    flex-direction: column;
+    animation: loginIn 0.3s ease forwards;
+    transform: translateX(1rem);
+    box-shadow: .1rem .1rem .4rem rgba(255, 255, 255, 0.755), inset .2rem .2rem .8rem rgba(0, 0, 0, 0.519);
+}
+
+@keyframes loginIn {
+    from {
+        transform: translateX(1rem);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+.loginHead {
+    width: 100%;
+    height: 25%;
+    flex-direction: column;
+}
+
+.loginTitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: rgb(0, 18, 119);
+}
+
+
+.loginBody {
+    width: 90%;
+    height: 50%;
+    flex-direction: column;
+    align-items: start;
+}
+
+.loginElement {
+    width: 70%;
+    height: 40%;
+    flex-direction: column;
+    align-items: start;
+}
+
+.labelLogin {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #001932;
+}
+
+.loginInput {
+    width: 90%;
+    height: 1.7rem;
+    padding: .2rem 0.5rem;
+    font-size: 0.7rem;
+    margin: .4rem 0;
+    border-radius: 0.3rem;
+    border: 1px solid gray;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #ffffff00;
+}
+
+.loginInput:hover {
+    cursor: pointer;
+    border: 1px solid rgb(255, 255, 255);
+    box-shadow: 0 0 .1rem rgb(144, 0, 173);
+}
+
+
+.loginSubmit {
+    width: 100%;
+    height: 25%;
+}
+
+.loginBTN {
+    width: 8rem;
+    height: 2rem;
+    background-color: #0070e8;
+    color: aliceblue;
+    font-size: 0.8rem;
+    column-gap: 0.3rem;
+    border: none;
+    box-shadow: 0 0 .1rem aliceblue;
+    border-radius: .3rem;
+    transition: all 0.3s ease;
+}
+
+.loginBTN:hover {
+    cursor: pointer;
+    background-color: #004ea2;
+}
+
+.loginBTN:active {
+    background-color: #06c200;
+    transform: scale(0.9);
+}
+
+.loginIcon {
+    width: 1rem;
+    height: 1rem;
+    color: rgb(255, 255, 255);
+}
+
+
+@media screen and (max-width: 480px) {
+    .loginBox {
+        width: 17rem;
+        height: 20rem;
+    }
+
+    .loginTitle {
+        font-size: 1.2rem;
+    }
+
+    .loginBody {
+        width: 80%;
+    }
+
+    .loginElement {
+        width: 90%;
+    }
+
+    .labelLogin {
+        font-size: 0.65rem;
+    }
+
+    .loginInput {
+        width: 90%;
+        height: 1.5rem;
+        font-size: 0.6rem;
+    }
+
+    .loginBTN {
+        width: 7rem;
+        height: 1.6rem;
+        font-size: 0.6rem;
+    }
+
+    .loginIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+        color: rgb(255, 255, 255);
+    }
+}
+
+
+@media screen and (min-width: 480px) and (max-width: 780px) {
+    .loginBox {
+        width: 17rem;
+        height: 20rem;
+    }
+
+    .loginTitle {
+        font-size: 1.2rem;
+    }
+
+    .loginBody {
+        width: 80%;
+    }
+
+    .loginElement {
+        width: 90%;
+    }
+
+    .labelLogin {
+        font-size: 0.65rem;
+    }
+
+    .loginInput {
+        width: 90%;
+        height: 1.5rem;
+        font-size: 0.6rem;
+    }
+
+    .loginBTN {
+        width: 7rem;
+        height: 1.6rem;
+        font-size: 0.6rem;
+    }
+
+    .loginIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+        color: rgb(255, 255, 255);
+    }
+}

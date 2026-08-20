@@ -1,0 +1,185 @@
+/* navBar.css  */
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-size: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.displayFlex-navBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navBar {
+    width: 100%;
+    height: 8vh;
+    background-color: #13002d;
+    justify-content: space-between;
+}
+
+.navTitleBox {
+    height: 100%;
+    margin: 0 1rem;
+}
+
+.navTitle {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0 .5rem;
+    color: rgb(177, 219, 255);
+}
+
+.navTitleIcon {
+    color: rgb(177, 219, 255);
+}
+
+.loginButtonBox {
+    height: 100%;
+    margin: 0 1rem;
+}
+
+.loginButton {
+    width: 8rem;
+    height: 2rem;
+    background-color: rgb(0, 46, 87);
+    color: rgb(144, 144, 144);
+    font-size: .9rem;
+    border: none;
+    border-radius: .3rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.loginButton:hover {
+    cursor: pointer;
+    background-color: rgb(80, 173, 255);
+    color: rgb(0, 0, 82);
+}
+
+.loginButton:active {
+    transform: scale(0.9);
+}
+
+.loginButtonIcon {
+    width: .9rem;
+    height: .9rem;
+    margin: 0 .2rem;
+}
+
+
+@media screen and (max-width:480px) {
+    .navBar {
+        width: 100%;
+        height: 8vh;
+    }
+
+    .navTitleBox {
+        height: 100%;
+        justify-content: left;
+    }
+
+    .navTitle {
+        font-size:.8rem;
+        margin: 0 .5rem;
+    }
+
+    .loginButton {
+        width: 5rem;
+        height: 1.5rem;
+        font-size: .5rem;
+    }
+
+    .loginButtonIcon {
+        width: .7rem;
+        height: .7rem;
+        margin: 0 .2rem;
+    }
+}
+
+
+@media screen and (min-width:481px) and (max-width: 780px) {
+    .navBar {
+        height: 6vh;
+    }
+
+    .navTitleBox {
+        height: 100%;
+    }
+
+    .navTitle {
+        font-size: 1rem;
+        margin: 0 .5rem;
+    }
+
+    .loginButton {
+        width: 5rem;
+        height: 1.5rem;
+        font-size: .5rem;
+    }
+
+    .loginButtonIcon {
+        width: .7rem;
+        height: .7rem;
+        margin: 0 .2rem;
+    }
+}
+
+@media screen and (min-width:781px) and (max-width: 1024px) {
+    .navBar {
+        height: 8vh;
+    }
+
+    .navTitleBox {
+        height: 100%;
+    }
+
+    .navTitle {
+        font-size: 1rem;
+        margin: 0 .5rem;
+    }
+
+    .loginButton {
+        width: 6.5rem;
+        height: 1.8rem;
+        font-size: .7rem;
+    }
+
+    .loginButtonIcon {
+        width: .7rem;
+        height: .7rem;
+        margin: 0 .2rem;
+    }
+}
+
+@media screen and (min-width:1025px) and (max-width: 1330px) {
+    .navBar {
+        height: 10vh;
+    }
+
+    .navTitleBox {
+        height: 100%;
+    }
+
+    .navTitle {
+        font-size: 1rem;
+        margin: 0 .5rem;
+    }
+
+    .loginButton {
+        width: 6.5rem;
+        height: 1.8rem;
+        font-size: .7rem;
+    }
+
+    .loginButtonIcon {
+        width: .7rem;
+        height: .7rem;
+        margin: 0 .2rem;
+    }
+}

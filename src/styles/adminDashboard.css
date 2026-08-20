@@ -1,0 +1,1232 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-size: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.fb-db {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboardBody {
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    background-color: #13002d;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.dbNavBar {
+    width: 100%;
+    height: 10vh;
+    justify-content: space-between;
+}
+
+.dbNav {
+    height: 100%;
+    column-gap: .4rem;
+    margin: 0 1rem;
+}
+
+.dbNavIcon {
+    width: 2rem;
+    height: 2rem;
+    color: rgb(123, 0, 190);
+}
+
+.dbTitleBox {
+    flex-direction: column;
+    align-items: start;
+}
+
+.dbTitle {
+    font-size: 1.5rem;
+    color: rgb(0, 230, 251);
+    font-weight: 500;
+}
+
+.dbDesc {
+    font-size: 0.9rem;
+    color: #979797;
+}
+
+.logoutBTN {
+    width: 7rem;
+    height: 2.2rem;
+    background-color: rgba(240, 248, 255, 0.082);
+    color: rgb(201, 201, 201);
+    font-size: 0.9rem;
+    column-gap: .3rem;
+    border: 1px solid rgba(240, 248, 255, 0.46);
+    border-radius: 0.6rem;
+    margin: 0 1rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(1rem);
+}
+
+.logoutBTN:hover {
+    cursor: pointer;
+    box-shadow: .1rem .1rem .2rem aliceblue, inset .1rem .1rem .2rem rgb(0, 30, 56);
+}
+
+.logoutBTN:active {
+    transform: scale(0.8);
+
+}
+
+.logoutIcon {
+    width: 1rem;
+    height: 1rem;
+    color: rgb(201, 201, 201);
+}
+
+
+.dbBody {
+    width: 100%;
+    height: 90vh;
+    flex-direction: column;
+}
+
+.counterBox {
+    width: 100%;
+    height: 25%;
+}
+
+.leftCounterBox,
+.rightCounterBox {
+    width: 50%;
+    height: 100%;
+    justify-content: space-evenly;
+}
+
+.counterContainerDiv {
+    width: 40%;
+    height: 70%;
+    border-radius: 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background-color: #2a005d5e;
+    box-shadow: .2rem .2rem .2rem rgba(240, 248, 255, 0.388), inset .2rem .2rem .2rem rgba(0, 0, 0, 0.388);
+}
+
+.dbIconContainer {
+    width: 30%;
+    height: 100%;
+
+}
+
+.dbIconDecoration1 {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: rgb(38 38 38);
+    border-radius: 50%;
+}
+
+.dbIcon1 {
+    width: 1.7rem;
+    height: 1.7rem;
+    color: rgb(142, 78, 0);
+}
+
+.dbIconDecoration2 {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: rgb(38 38 38);
+    border-radius: 50%;
+}
+
+.dbIcon2 {
+    width: 1.7rem;
+    height: 1.7rem;
+    color: rgb(0, 160, 19);
+}
+
+.dbIconDecoration3 {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: rgb(38 38 38);
+    border-radius: 50%;
+}
+
+.dbIcon3 {
+    width: 1.7rem;
+    height: 1.7rem;
+    color: rgb(0, 40, 185);
+}
+
+.dbIconDecoration4 {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: rgb(38 38 38);
+    border-radius: 50%;
+}
+
+.dbIcon4 {
+    width: 1.7rem;
+    height: 1.7rem;
+    color: rgb(163, 0, 188);
+}
+
+.dbCounterTagBox {
+    width: 70%;
+    height: 100%;
+    flex-direction: column;
+    align-items: start;
+    row-gap: 0.5rem;
+}
+
+
+.dbCounterTag {
+    font-size: 1.2rem;
+    color: rgb(2, 188, 188);
+}
+
+.dbCount {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #979797;
+}
+
+
+
+.displayBox {
+    width: 100%;
+    height: 75%;
+    justify-content: space-between;
+}
+
+.showPendingBox {
+    width: 70%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: left;
+    row-gap: .6rem;
+}
+
+.showPendingHead {
+    width: 95%;
+    height: 15%;
+    justify-content: space-between;
+
+}
+
+.showPendingText {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #979797;
+}
+
+.sortingBTN {
+    width: 10rem;
+    height: 2rem;
+    background-color: #89e6ff5b;
+    color: #bfbfbf;
+    border: none;
+    outline: none;
+    border-radius: .2rem;
+    padding: 0.2rem;
+}
+
+.sortingBTN:hover {
+    cursor: pointer;
+    background-color: #8856d19a;
+    color: #13002d;
+}
+
+option {
+    background-color: rgb(140, 140, 140);
+    color: black;
+
+}
+
+
+.showPendingBody {
+    width: 95%;
+    height: 80%;
+    flex-direction: column;
+    border-radius: 0.7rem;
+    justify-content: left;
+    border: 1px solid rgba(255, 255, 255, 0.347);
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: #ffffff00;
+    backdrop-filter: blur(1.2rem);
+    box-shadow: inset 0.1rem 0.1rem 0.2rem rgba(240, 248, 255, 0.196);
+
+}
+
+.tableHeader {
+    width: 99%;
+    height: 15%;
+    flex-shrink: 0;
+    justify-content: space-evenly;
+}
+
+.tableHeader .tableDataField {
+    font-weight: 500;
+    font-size: 1rem;
+    color: #00e1ff;
+}
+
+.tableData {
+    width: 99%;
+    height: 2.5rem;
+    min-height: 2.5rem;
+    flex-shrink: 0;
+    justify-content: space-evenly;
+    border-top: 1px solid gray;
+    color: antiquewhite;
+}
+
+.tableDataField {
+    font-size: 0.8rem;
+    width: 16%;
+}
+
+.quickFeatureBox {
+    width: 28%;
+    height: 98%;
+    flex-direction: column;
+    align-items: start;
+    justify-content: left;
+}
+
+.pieChartBox {
+    width: 25rem;
+    height: 12rem;
+    border-radius: 0.7rem;
+    margin: 1.4rem 0;
+    box-shadow: inset .2rem .2rem .8rem rgba(240, 248, 255, 0.452), .2rem .2rem .8rem rgba(255, 255, 255, 0.292);
+}
+
+.pieChart {
+    width: 40%;
+    height: 100%;
+}
+
+.statsBox {
+    width: 60%;
+    height: 100%;
+    flex-direction: column;
+    row-gap: .5rem;
+}
+
+.statContainer {
+    width: 100%;
+    height: 2rem;
+    justify-content: left;
+}
+
+.statColor {
+    width: 15px;
+    height: 15px;
+    margin: 0 1rem;
+    border-radius: 50%;
+}
+
+.stat {
+    font-size: 1.2rem;
+    height: 100%;
+    color: aliceblue;
+    letter-spacing: 0.1rem;
+}
+
+
+.addStudentBox {
+    width: 25rem;
+    height: 12rem;
+    margin: 1.4rem 0;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+}
+
+.quickHeaderTitle {
+    font-size: 1.2rem;
+    padding: 1rem 0.5rem;
+    font-weight: 550;
+    color: #979797;
+}
+
+.btn-dimensions {
+    width: 18rem;
+    height: 2.5rem;
+    margin: 0.7rem 1rem;
+    border-radius: .5rem;
+    color: rgb(136, 136, 136);
+    font-size: 1rem;
+    border: none;
+    box-shadow: .1rem .2rem .4rem rgb(0, 167, 201), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-dimensions:hover {
+    cursor: pointer;
+    color: aliceblue;
+    box-shadow: .1rem .2rem .4rem rgb(0, 201, 57), inset .1rem .1rem .1rem rgb(255, 255, 255);
+}
+
+.btn-dimensions:active {
+    transform: scale(0.8);
+}
+
+.featureIcon {
+    width: 1.2rem;
+    height: 1.2rem;
+    color: rgb(0, 229, 255);
+    margin: 0 .4rem;
+}
+
+
+
+/* MEDIA QUERY FOR SCREEN SIZE < 480PX  */
+@media (max-width: 480px) {
+
+    .dbNavBar {
+        height: 10vh;
+    }
+
+    .dbNavIcon {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .dbTitle {
+        font-size: 1rem;
+    }
+
+    .dbDesc {
+        font-size: 0.7rem;
+    }
+
+    .logoutBTN {
+        width: 4rem;
+        height: 1.6rem;
+        font-size: 0.6rem;
+        column-gap: .3rem;
+        margin: 0 .3rem;
+        border-radius: 0.4rem;
+    }
+
+    .logoutIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+
+    .dbBody {
+        height: 90vh;
+    }
+
+    .counterBox {
+        flex-direction: column;
+        height: 30%;
+    }
+
+    .leftCounterBox,
+    .rightCounterBox {
+        width: 100%;
+        height: 50%;
+    }
+
+    .counterContainerDiv {
+        width: 39%;
+        height: 70%;
+        border-radius: 0.3rem;
+        box-shadow: .1rem .1rem .1rem rgba(240, 248, 255, 0.388), inset .1rem .1rem .1rem rgba(0, 0, 0, 0.388);
+    }
+
+    .dbIconContainer {
+        width: 30%;
+        height: 100%;
+    }
+
+    .dbIconDecoration1,
+    .dbIconDecoration2,
+    .dbIconDecoration3,
+    .dbIconDecoration4 {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .dbIcon1,
+    .dbIcon2,
+    .dbIcon3,
+    .dbIcon4 {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .dbCounterTag {
+        font-size: 0.6rem;
+    }
+
+    .dbCount {
+        font-size: 1rem;
+    }
+
+
+    .displayBox {
+        width: 100%;
+        height: 70%;
+        flex-direction: column;
+    }
+
+    .showPendingBox {
+        width: 95%;
+    }
+
+    .showPendingHead {
+        width: 95%;
+        height: 15%;
+        align-items: end;
+
+    }
+
+    .showPendingText {
+        font-size: 1rem;
+    }
+
+    .sortingBTN {
+        width: 5rem;
+        height: 1.6rem;
+        font-size: 0.7rem;
+    }
+
+    .showPendingBody {
+        width: 95%;
+        height: 80%;
+        flex-direction: column;
+        border-radius: 0.5rem;
+        box-shadow: inset 0.1rem 0.1rem 0.1rem rgba(240, 248, 255, 0.196);
+        overflow-x: auto;
+    }
+
+    .tableHeader {
+        height: 12%;
+    }
+
+    .tableHeader .tableDataField {
+        font-size: .6rem;
+    }
+
+    .tableData {
+        width: 99%;
+        height: 2.5rem;
+        min-height: 2.5rem;
+        justify-content: space-evenly;
+    }
+
+    .tableDataField {
+        font-size: 0.5rem;
+        width: 15%;
+    }
+
+    .quickFeatureBox {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .pieChartBox {
+        width: 90%;
+        height: 9rem;
+        border-radius: 0.5rem;
+        box-shadow: inset .1rem .1rem .4rem rgba(240, 248, 255, 0.452), .1rem .1rem .4rem rgba(255, 255, 255, 0.292);
+    }
+
+    .pieChart {
+        width: 35%;
+    }
+
+    .statsBox {
+        width: 60%;
+        height: 100%;
+        flex-direction: column;
+        row-gap: .5rem;
+    }
+
+    .statContainer {
+        width: 100%;
+        height: 2rem;
+        justify-content: left;
+    }
+
+    .statColor {
+        width: 10px;
+        height: 10px;
+    }
+
+    .stat {
+        font-size: 0.9rem;
+    }
+
+
+    .addStudentBox {
+        width: 90%;
+        margin: .4rem 0;
+    }
+
+    .quickHeaderTitle {
+        font-size: 1rem;
+    }
+
+    .btn-dimensions {
+        width: 10rem;
+        height: 1.5rem;
+        margin: 0.7rem 1rem;
+        border-radius: .3rem;
+        font-size: 0.55rem;
+        box-shadow: .1rem .1rem .2rem rgb(0, 167, 201), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .btn-dimensions:hover {
+        box-shadow: .1rem .1rem .2rem rgb(0, 201, 57), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .featureIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+        margin: 0 .4rem;
+    }
+}
+
+
+/* MEDIA QUERY FOR SCREEN  480 < SIZE < 768  */
+@media (min-width: 480px) and (max-width: 768px) {
+
+    .dbNavBar {
+        height: 10vh;
+    }
+
+    .dbNavIcon {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .dbTitle {
+        font-size: 1rem;
+    }
+
+    .dbDesc {
+        font-size: 0.7rem;
+    }
+
+    .logoutBTN {
+        width: 5rem;
+        height: 1.6rem;
+        font-size: 0.6rem;
+        column-gap: .3rem;
+        margin: 0 .3rem;
+        border-radius: 0.4rem;
+    }
+
+    .logoutIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+
+    .dbBody {
+        height: 90vh;
+    }
+
+    .counterBox {
+        flex-direction: column;
+        height: 30%;
+    }
+
+    .leftCounterBox,
+    .rightCounterBox {
+        width: 100%;
+        height: 50%;
+    }
+
+    .counterContainerDiv {
+        width: 39%;
+        height: 70%;
+        border-radius: 0.3rem;
+        box-shadow: .1rem .1rem .1rem rgba(240, 248, 255, 0.388), inset .1rem .1rem .1rem rgba(0, 0, 0, 0.388);
+    }
+
+    .dbIconContainer {
+        width: 30%;
+        height: 100%;
+    }
+
+    .dbIconDecoration1,
+    .dbIconDecoration2,
+    .dbIconDecoration3,
+    .dbIconDecoration4 {
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .dbIcon1,
+    .dbIcon2,
+    .dbIcon3,
+    .dbIcon4 {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .dbCounterTag {
+        font-size: 0.7rem;
+    }
+
+    .dbCount {
+        font-size: 1.1rem;
+    }
+
+
+    .displayBox {
+        width: 100%;
+        height: 70%;
+        flex-direction: column;
+    }
+
+    .showPendingBox {
+        width: 95%;
+    }
+
+    .showPendingHead {
+        width: 95%;
+        height: 15%;
+        align-items: end;
+
+    }
+
+    .showPendingText {
+        font-size: 1.3rem;
+    }
+
+    .sortingBTN {
+        width: 5rem;
+        height: 1.6rem;
+        font-size: 0.7rem;
+    }
+
+    .showPendingBody {
+        width: 95%;
+        height: 80%;
+        flex-direction: column;
+        border-radius: 0.5rem;
+        box-shadow: inset 0.1rem 0.1rem 0.1rem rgba(240, 248, 255, 0.196);
+        overflow-x: auto;
+    }
+
+    .tableHeader {
+        height: 12%;
+    }
+
+    .tableHeader .tableDataField {
+        font-size: .9rem;
+    }
+
+    .tableData {
+        width: 99%;
+        height: 2.5rem;
+        min-height: 2.5rem;
+        justify-content: space-evenly;
+    }
+
+    .tableDataField {
+        font-size: 0.5rem;
+        width: 15%;
+    }
+
+    .quickFeatureBox {
+        width: 100%;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: row;
+    }
+
+    .pieChartBox {
+        width: 50%;
+        height: 9rem;
+        border-radius: 0.5rem;
+        box-shadow: inset .1rem .1rem .4rem rgba(240, 248, 255, 0.452), .1rem .1rem .4rem rgba(255, 255, 255, 0.292);
+    }
+
+    .pieChart {
+        width: 35%;
+    }
+
+    .statsBox {
+        width: 60%;
+        height: 100%;
+        flex-direction: column;
+        row-gap: .5rem;
+    }
+
+    .statContainer {
+        width: 100%;
+        height: 2rem;
+        justify-content: left;
+    }
+
+    .statColor {
+        width: 10px;
+        height: 10px;
+    }
+
+    .stat {
+        font-size: 0.9rem;
+    }
+
+
+    .addStudentBox {
+        width: 40%;
+        margin: .4rem 0;
+    }
+
+    .quickHeaderTitle {
+        font-size: 1rem;
+    }
+
+    .btn-dimensions {
+        width: 10rem;
+        height: 1.5rem;
+        margin: 0.7rem 1rem;
+        border-radius: .3rem;
+        font-size: 0.55rem;
+        box-shadow: .1rem .1rem .2rem rgb(0, 167, 201), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .btn-dimensions:hover {
+        box-shadow: .1rem .1rem .2rem rgb(0, 201, 57), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .featureIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+        margin: 0 .4rem;
+    }
+}
+
+
+/* MEDIA QUERY FOR SCREEN  769 < SIZE < 1024  */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .dbNavBar {
+        height: 10vh;
+    }
+
+    .dbNavIcon {
+        width: 2.1rem;
+        height: 2.1rem;
+    }
+
+    .dbTitle {
+        font-size: 1.3rem;
+    }
+
+    .dbDesc {
+        font-size: 0.9rem;
+    }
+
+    .logoutBTN {
+        width: 7rem;
+        height: 2.4rem;
+        font-size: 0.9rem;
+        column-gap: .5rem;
+    }
+
+    .logoutIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+
+    .dbBody {
+        height: 90vh;
+    }
+
+    .counterBox {
+        flex-direction: column;
+        height: 30%;
+    }
+
+    .leftCounterBox,
+    .rightCounterBox {
+        width: 100%;
+        height: 50%;
+    }
+
+    .counterContainerDiv {
+        width: 30%;
+        height: 80%;
+        border-radius: 0.3rem;
+        box-shadow: .1rem .1rem .1rem rgba(240, 248, 255, 0.388), inset .1rem .1rem .1rem rgba(0, 0, 0, 0.388);
+    }
+
+    .dbIconContainer {
+        width: 30%;
+        height: 100%;
+    }
+
+    .dbIconDecoration1,
+    .dbIconDecoration2,
+    .dbIconDecoration3,
+    .dbIconDecoration4 {
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .dbIcon1,
+    .dbIcon2,
+    .dbIcon3,
+    .dbIcon4 {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .dbCounterTag {
+        font-size: 0.9rem;
+    }
+
+    .dbCount {
+        font-size: 1.3rem;
+    }
+
+
+    .displayBox {
+        width: 100%;
+        height: 70%;
+        flex-direction: column;
+    }
+
+    .showPendingBox {
+        width: 95%;
+    }
+
+    .showPendingHead {
+        width: 95%;
+        height: 15%;
+        align-items: end;
+
+    }
+
+    .showPendingText {
+        font-size: 1.3rem;
+    }
+
+    .sortingBTN {
+        width: 5rem;
+        height: 1.6rem;
+        font-size: 0.7rem;
+    }
+
+    .showPendingBody {
+        width: 95%;
+        height: 80%;
+        flex-direction: column;
+        border-radius: 0.5rem;
+        box-shadow: inset 0.1rem 0.1rem 0.1rem rgba(240, 248, 255, 0.196);
+        overflow-x: auto;
+    }
+
+    .tableHeader {
+        height: 12%;
+    }
+
+    .tableHeader .tableDataField {
+        font-size: .9rem;
+    }
+
+    .tableData {
+        width: 99%;
+        height: 2.5rem;
+        min-height: 2.5rem;
+        justify-content: space-evenly;
+    }
+
+    .tableDataField {
+        font-size: 0.7rem;
+        width: 15%;
+    }
+
+    .quickFeatureBox {
+        width: 100%;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: row;
+    }
+
+    .pieChartBox {
+        width: 50%;
+        height: 9rem;
+        border-radius: 0.5rem;
+        box-shadow: inset .1rem .1rem .4rem rgba(240, 248, 255, 0.452), .1rem .1rem .4rem rgba(255, 255, 255, 0.292);
+    }
+
+    .pieChart {
+        width: 35%;
+    }
+
+    .statsBox {
+        width: 60%;
+        height: 100%;
+        flex-direction: column;
+        row-gap: .5rem;
+    }
+
+    .statContainer {
+        width: 100%;
+        height: 1.8rem;
+        justify-content: left;
+    }
+
+    .statColor {
+        width: 10px;
+        height: 10px;
+    }
+
+    .stat {
+        font-size: 0.9rem;
+    }
+
+
+    .addStudentBox {
+        width: 40%;
+        margin: .4rem 0;
+    }
+
+    .quickHeaderTitle {
+        font-size: 1rem;
+    }
+
+    .btn-dimensions {
+        width: 11rem;
+        height: 2rem;
+        margin: 0.7rem 1rem;
+        border-radius: .3rem;
+        font-size: 0.7rem;
+        box-shadow: .1rem .1rem .2rem rgb(0, 167, 201), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .btn-dimensions:hover {
+        box-shadow: .1rem .1rem .2rem rgb(0, 201, 57), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .featureIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+        margin: 0 .4rem;
+    }
+}
+
+
+/* MEDIA QUERY FOR SCREEN  1024 < SIZE < 1024  */
+@media (min-width: 1025px) and (max-width: 1330px) {
+
+    .dbNavBar {
+        height: 10vh;
+    }
+
+    .dbNavIcon {
+        width: 2.1rem;
+        height: 2.1rem;
+    }
+
+    .dbTitle {
+        font-size: 1.3rem;
+    }
+
+    .dbDesc {
+        font-size: 0.9rem;
+    }
+
+    .logoutBTN {
+        width: 7rem;
+        height: 2.4rem;
+        font-size: 0.9rem;
+        column-gap: .5rem;
+    }
+
+    .logoutIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+
+    .dbBody {
+        height: 90vh;
+    }
+
+    .counterBox {
+        height: 30%;
+    }
+
+    .leftCounterBox,
+    .rightCounterBox {
+        width: 100%;
+        height: 50%;
+    }
+
+    .counterContainerDiv {
+        width: 40%;
+        height: 85%;
+        border-radius: 0.3rem;
+        box-shadow: .1rem .1rem .1rem rgba(240, 248, 255, 0.388), inset .1rem .1rem .1rem rgba(0, 0, 0, 0.388);
+    }
+
+    .dbIconContainer {
+        width: 30%;
+        height: 100%;
+    }
+
+    .dbIconDecoration1,
+    .dbIconDecoration2,
+    .dbIconDecoration3,
+    .dbIconDecoration4 {
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .dbIcon1,
+    .dbIcon2,
+    .dbIcon3,
+    .dbIcon4 {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+
+    .dbCounterTag {
+        font-size: 0.9rem;
+    }
+
+    .dbCount {
+        font-size: 1.3rem;
+    }
+
+
+    .displayBox {
+        width: 100%;
+        height: 70%;
+        flex-direction: column;
+    }
+
+    .showPendingBox {
+        width: 95%;
+    }
+
+    .showPendingHead {
+        width: 95%;
+        height: 15%;
+        align-items: end;
+
+    }
+
+    .showPendingText {
+        font-size: 1.3rem;
+    }
+
+    .sortingBTN {
+        width: 5rem;
+        height: 1.6rem;
+        font-size: 0.7rem;
+    }
+
+    .showPendingBody {
+        width: 95%;
+        height: 80%;
+        flex-direction: column;
+        border-radius: 0.5rem;
+        box-shadow: inset 0.1rem 0.1rem 0.1rem rgba(240, 248, 255, 0.196);
+        overflow-x: auto;
+    }
+
+    .tableHeader {
+        height: 12%;
+    }
+
+    .tableHeader .tableDataField {
+        font-size: .9rem;
+    }
+
+    .tableData {
+        width: 99%;
+        height: 2.5rem;
+        min-height: 2.5rem;
+        justify-content: space-evenly;
+    }
+
+    .tableDataField {
+        font-size: 0.7rem;
+        width: 15%;
+    }
+
+    .quickFeatureBox {
+        width: 100%;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: row;
+    }
+
+    .pieChartBox {
+        width: 50%;
+        height: 11rem;
+        border-radius: 0.5rem;
+        box-shadow: inset .1rem .1rem .4rem rgba(240, 248, 255, 0.452), .1rem .1rem .4rem rgba(255, 255, 255, 0.292);
+    }
+
+    .pieChart {
+        width: 35%;
+    }
+
+    .statsBox {
+        width: 60%;
+        height: 100%;
+        flex-direction: column;
+        row-gap: .5rem;
+    }
+
+    .statContainer {
+        width: 100%;
+        height: 1.8rem;
+        justify-content: left;
+    }
+
+    .statColor {
+        width: 10px;
+        height: 10px;
+    }
+
+    .stat {
+        font-size: 0.9rem;
+    }
+
+
+    .addStudentBox {
+        width: 40%;
+        margin: .4rem 0;
+    }
+
+    .quickHeaderTitle {
+        font-size: 1rem;
+    }
+
+    .btn-dimensions {
+        width: 11rem;
+        height: 2rem;
+        margin: 0.7rem 1rem;
+        border-radius: .3rem;
+        font-size: 0.7rem;
+        box-shadow: .1rem .1rem .2rem rgb(0, 167, 201), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .btn-dimensions:hover {
+        box-shadow: .1rem .1rem .2rem rgb(0, 201, 57), inset .1rem .1rem .1rem rgb(255, 255, 255);
+    }
+
+    .featureIcon {
+        width: 0.8rem;
+        height: 0.8rem;
+        margin: 0 .4rem;
+    }
+}
