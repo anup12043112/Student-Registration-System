@@ -221,8 +221,8 @@ return (
                                     return (
                                         <div className="tableData fb-db" key={form.id}>
                                             <p className="tableDataField">{form.name}</p>
-                                            <p className="tableDataField">{form.department}</p>
                                             <p className="tableDataField">{form.course}</p>
+                                            <p className="tableDataField">{form.department}</p>
                                             <p className="tableDataField">{form.gender}</p>
                                             <p className="tableDataField">{form.nationality}</p>
                                         </div>
