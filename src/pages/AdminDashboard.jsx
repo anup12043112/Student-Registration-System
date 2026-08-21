@@ -209,8 +209,8 @@ return (
                     <div className="showPendingBody fb-db">
                         <div className="tableHeader fb-db">
                             <p className="tableDataField bold">Name</p>
-                            <p className="tableDataField">Department</p>
                             <p className="tableDataField">Course</p>
+                            <p className="tableDataField">Department</p>
                             <p className="tableDataField">Gender</p>
                             <p className="tableDataField">Nationality</p>
                         </div>

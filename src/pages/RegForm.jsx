@@ -100,12 +100,12 @@ export default function RegForm({onClose, isClosing}) {
 
                     {/* DEPARTMENT INPUT  */}
                     <div className="inputBoxContainer flexBox-regForm">
-                        <p className="inputTitle felxBox-regForm">Department<span className="
+                        <p className="inputTitle felxBox-regForm">Course<span className="
                         requiredSign">*</span></p>
                         <div className="inputField flexBox-regForm">
                             <University className="formIcons felxBox-regForm" />
-                            <select name="department" className="dropDwon" onChange={handleChangeCourse} required>
-                                <option value="" disabled selected hidden>Department</option>
+                            <select name="course" className="dropDwon" onChange={handleChangeCourse} required>
+                                <option value="" disabled selected hidden>Course</option>
                                 {courses ? (
                                     courses.map(course => {
                                         return <option value={course.course} className="options" key={course.id}>{course.course}</option>
@@ -122,19 +122,19 @@ export default function RegForm({onClose, isClosing}) {
 
                     {/* COURSE INPUT  */}
                     <div className="inputBoxContainer flexBox-regForm">
-                        <p className="inputTitle felxBox-regForm">Course<span className="
+                        <p className="inputTitle felxBox-regForm">Department<span className="
                         requiredSign">*</span></p>
                         <div className="inputField flexBox-regForm">
                             <GraduationCap className="formIcons felxBox-regForm" />
-                            <select name="course" className="dropDwon" onChange={handleChange} required>
-                                <option value="" disabled selected hidden>Course</option>
+                            <select name="department" className="dropDwon" onChange={handleChange} required>
+                                <option value="" disabled selected hidden>Department</option>
                                 {
                                     isCourseSelected ? (
                                         relatedCourses.map(item => {
                                             return <option value={item.department} key={item.id} className="options">{item.department}</option>
                                         })
                                     ) : (
-                                        <option value="" >Please select the department</option>
+                                        <option value="" >Please select the Course</option>
                                     )
                                 }
                             </select>
